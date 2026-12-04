@@ -1,5 +1,33 @@
 [
   {
+    "company": "학사",
+    "title": "서바이번트바이오로직스 효능평가 및 항체개발 연구원[신입/경력] 채용 공고",
+    "period": "",
+    "tags": [
+      "정규직",
+      "신입사원",
+      "3600만원 이상 ~ 6000만원 미만",
+      "생물공학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067870&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "박사",
+    "title": "서울대학교병원 (서울대학교 의과대학) 비뇨의학과 박사후연구원 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4200만원 이상 ~ 5500만원 미만",
+      "종양의학/면역의학/분자세포의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067895&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
     "company": "석사",
     "title": "연세대학교의과대학 다안 암 연구실(폐암 신약개발) 석사 연구원 채용",
     "period": "",
@@ -11,7 +39,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067380&article.offset=0&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -25,7 +53,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066935&article.offset=0&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -39,7 +67,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065186&article.offset=0&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -53,7 +81,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066350&article.offset=0&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -67,7 +95,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066447&article.offset=0&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -81,7 +109,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066268&article.offset=0&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -95,203 +123,77 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065317&article.offset=0&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "아주대학교 의과대학 의과학연구소/핵심연구지원센터",
-    "period": "",
-    "tags": [
-      "계약직",
-      "연구원",
-      "3800만원 이상 ~ 5200만원 미만",
-      "분자생물학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067744&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "박사",
-    "title": "연세대학교 약학대학(국제캠퍼스) 포스닥 채용",
-    "period": "",
-    "tags": [
-      "계약직",
-      "PostDoc",
-      "6000만원 이상 ~ 6000만원 미만",
-      "세포생물학/분자세포의학/분자생물학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067697&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
-    "title": "충남대학교 핸즈온 사이언스센터",
-    "period": "",
-    "tags": [
-      "계약직",
-      "연구원",
-      "2600만원 이상 ~ 2600만원 미만",
-      "기타"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067694&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "학사",
-    "title": "(주)아제라메디 부설연구소",
-    "period": "",
-    "tags": [
-      "계약직",
-      "연구원",
-      "3000만원 이상 ~ 5000만원 미만",
-      "세포생물학/분자생물학/면역학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067673&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "서연아이여성의원",
+    "title": "주식회사 고려비엔피 연구개발본부 채용",
     "period": "",
     "tags": [
       "정규직",
       "연구원",
-      "4000만원 이상 ~ 4000만원 미만",
-      "생명과학 기타/기타"
+      "3100만원 이상 ~ 8000만원 미만",
+      "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067671&article.offset=0&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067978&article.offset=0&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "박사",
-    "title": "고려대학교 의과대학 생리학교실",
-    "period": "",
-    "tags": [
-      "계약직",
-      "PostDoc",
-      "6000만원 이상 ~ 6500만원 미만",
-      "생리학/노화/암생물학/신경생물학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067655&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사수료",
-    "title": "이지케어텍",
-    "period": "",
-    "tags": [
-      "계약직",
-      "전문연구요원(구.병특)",
-      "3700만원 이상 ~ 5500만원 미만",
-      "기타"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067652&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
-    "title": "삼성서울병원 미래의학연구원",
-    "period": "",
-    "tags": [
-      "계약직",
-      "연구원",
-      "3800만원 이상 ~ 4000만원 미만",
-      "유전 및 유전체의학/유전학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067646&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "(주)알테오젠 RA 담당자 모집 (~12/13 서울근무 가능)",
-    "period": "",
-    "tags": [
-      "정규직",
-      "신입사원",
-      "4600만원 이상 ~ 7000만원 미만",
-      "바이오·의료융합 기타"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067640&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "순천향대학교 부천병원 안과",
-    "period": "",
-    "tags": [
-      "계약직",
-      "연구원",
-      "3000만원 이상 ~ 4000만원 미만",
-      "분자생물학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067622&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "학사",
-    "title": "이화여자대학교 병리학교실",
-    "period": "",
-    "tags": [
-      "계약직",
-      "조교",
-      "2600만원 이상 ~ 2600만원 미만",
-      "생명과학 기타"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067620&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "가톨릭대학교 의과대학 의생명과학교실 [행정업무 경험자 우대]",
-    "period": "",
-    "tags": [
-      "계약직",
-      "조교",
-      "4100만원 이상 ~ 4300만원 미만",
-      "세포생물학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067540&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "박사",
-    "title": "전남대학교 농업생명과학대학",
-    "period": "",
-    "tags": [
-      "계약직",
-      "연구교수",
-      "4800만원 이상 ~ 8000만원 미만",
-      "식물학/식량작물 및 원예작물/생물공학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067531&article.offset=0&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "학사",
-    "title": "SK바이오사이언스 12월 경력사원 수시채용",
+    "title": "(주)셀라티스 영업담당자 모집",
     "period": "",
     "tags": [
       "정규직",
       "경력사원",
-      "9900만원 이상 ~ 9900만원 미만",
-      "면역학/면역의학/기타"
+      "3200만원 이상 ~ 7000만원 미만",
+      "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067529&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067960&article.offset=0&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "학사",
+    "title": "[Harvard Medical School / Brigham and Women's Hospital] Research Trainee 모집",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "4000만원 이상 ~ 4300만원 미만",
+      "면역의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067947&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "박사",
+    "title": "프랑스 국립과학연구센터 (CNRS), Institute of Human Genetics (IGH), 박사후연구원",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "5000만원 이상 ~ 7500만원 미만",
+      "구조생물 및 생물물리학/분자생물학/세포생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067944&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "전문대졸",
+    "title": "서울아산병원",
+    "period": "",
+    "tags": [
+      "계약직",
+      "조교",
+      "20000만원 이상 ~ 20000만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067932&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -303,9 +205,373 @@
       "4500만원 이상 ~ 9000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067528&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067924&article.offset=0&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "학사",
+    "title": "(주)인트론바이오 R&BD 및 영업 부문",
+    "period": "",
+    "tags": [
+      "정규직",
+      "신입사원",
+      "4500만원 이상 ~ 9000만원 미만",
+      "바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067923&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "(주)인트론바이오 R&BD 부문 (인트론 R&BD 연구소)",
+    "period": "",
+    "tags": [
+      "정규직",
+      "신입사원",
+      "4500만원 이상 ~ 9000만원 미만",
+      "바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067922&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "농림축산검역본부",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "2600만원 이상 ~ 3400만원 미만",
+      "면역학/감염의학/다학제 융합/복합"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067921&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "박사",
+    "title": "국립식량과학원 품질관리평가과",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "3300만원 이상 ~ 5800만원 미만",
+      "식품학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067896&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "학사",
+    "title": "부산 센텀이룸 여성의원",
+    "period": "",
+    "tags": [
+      "정규직",
+      "연구원",
+      "3600만원 이상 ~ 5000만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067865&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "삼성서울병원 미래의학연구소",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3800만원 이상 ~ 4200만원 미만",
+      "면역의학/분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067862&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "박사",
+    "title": "[서울대학교 LAMP 포스닥] 시스템화학단백체학 연구실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "5500만원 이상 ~ 5500만원 미만",
+      "생화학/세포생물학/분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067851&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "ABCbiotech㈜ 제약·바이오 사업개발 및 프로젝트관리 팀장 채용",
+    "period": "",
+    "tags": [
+      "정규직",
+      "경력사원",
+      "6000만원 이상 ~ 10000만원 미만",
+      "약학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067848&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "박사",
+    "title": "[한국과학기술연구원(KIST) 뇌과학연구소] 신경회로 및 신경면역학 분야 박사후연구원 모집",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4500만원 이상 ~ 5000만원 미만",
+      "신경생물학/면역학/뇌인지과학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067836&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "순천향대학교 부천병원 안과",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3600만원 이상 ~ 4300만원 미만",
+      "분자세포의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067816&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "바이온사이트 Data Scientist (데이터 사이언티스트)",
+    "period": "",
+    "tags": [
+      "정규직",
+      "연구원",
+      "4000만원 이상 ~ 12000만원 미만",
+      "바이오·의료융합 기타/의약학 기타/생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067797&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "학사",
+    "title": "[(주)온코젠] 글로벌 임상개발 및 BD 경력직 모집",
+    "period": "",
+    "tags": [
+      "정규직",
+      "경력사원",
+      "3500만원 이상 ~ 7000만원 미만",
+      "생물공학/간호학/생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067779&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "아주대학교 의과대학 의과학연구소/핵심연구지원센터",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3800만원 이상 ~ 5200만원 미만",
+      "분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067744&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "박사",
+    "title": "연세대학교 약학대학(국제캠퍼스) 포스닥 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "6000만원 이상 ~ 6000만원 미만",
+      "세포생물학/분자세포의학/분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067697&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "학사",
+    "title": "충남대학교 핸즈온 사이언스센터",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "2600만원 이상 ~ 2600만원 미만",
+      "기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067694&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "학사",
+    "title": "(주)아제라메디 부설연구소",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3000만원 이상 ~ 5000만원 미만",
+      "세포생물학/분자생물학/면역학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067673&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "서연아이여성의원",
+    "period": "",
+    "tags": [
+      "정규직",
+      "연구원",
+      "4000만원 이상 ~ 4000만원 미만",
+      "생명과학 기타/기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067671&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "박사",
+    "title": "고려대학교 의과대학 생리학교실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "6000만원 이상 ~ 6500만원 미만",
+      "생리학/노화/암생물학/신경생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067655&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사수료",
+    "title": "이지케어텍",
+    "period": "",
+    "tags": [
+      "계약직",
+      "전문연구요원(구.병특)",
+      "3700만원 이상 ~ 5500만원 미만",
+      "기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067652&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "전문대졸",
+    "title": "삼성서울병원 미래의학연구원",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3800만원 이상 ~ 4000만원 미만",
+      "유전 및 유전체의학/유전학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067646&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "(주)알테오젠 RA 담당자 모집 (~12/13 서울근무 가능)",
+    "period": "",
+    "tags": [
+      "정규직",
+      "신입사원",
+      "4600만원 이상 ~ 7000만원 미만",
+      "바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067640&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "순천향대학교 부천병원 안과",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3000만원 이상 ~ 4000만원 미만",
+      "분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067622&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "학사",
+    "title": "이화여자대학교 병리학교실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "조교",
+      "2600만원 이상 ~ 2600만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067620&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "석사",
+    "title": "가톨릭대학교 의과대학 의생명과학교실 [행정업무 경험자 우대]",
+    "period": "",
+    "tags": [
+      "계약직",
+      "조교",
+      "4100만원 이상 ~ 4300만원 미만",
+      "세포생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067540&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "박사",
+    "title": "전남대학교 농업생명과학대학",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구교수",
+      "4800만원 이상 ~ 8000만원 미만",
+      "식물학/식량작물 및 원예작물/생물공학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067531&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
+  },
+  {
+    "company": "학사",
+    "title": "SK바이오사이언스 12월 경력사원 수시채용",
+    "period": "",
+    "tags": [
+      "정규직",
+      "경력사원",
+      "9900만원 이상 ~ 9900만원 미만",
+      "면역학/면역의학/기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067529&article.offset=40&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -317,9 +583,9 @@
       "3500만원 이상 ~ 5000만원 미만",
       "다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067522&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067522&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -331,9 +597,9 @@
       "5000만원 이상 ~ 7500만원 미만",
       "발생생물학/세포생물학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067520&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067520&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -345,9 +611,9 @@
       "6000만원 이상 ~ 8000만원 미만",
       "세포생물학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067513&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067513&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -359,9 +625,9 @@
       "4200만원 이상 ~ 8000만원 미만",
       "재생의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067498&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067498&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -373,9 +639,9 @@
       "3600만원 이상 ~ 20000만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067493&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067493&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -387,9 +653,9 @@
       "2600만원 이상 ~ 2600만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067489&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067489&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -401,9 +667,9 @@
       "3000만원 이상 ~ 5000만원 미만",
       "바이오소재/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067467&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067467&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -415,9 +681,9 @@
       "3000만원 이상 ~ 8000만원 미만",
       "바이오소재/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067466&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067466&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -429,9 +695,9 @@
       "3400만원 이상 ~ 3800만원 미만",
       "분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067463&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067463&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -443,9 +709,9 @@
       "5000만원 이상 ~ 5500만원 미만",
       "분자생물학/종양의학/다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067446&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067446&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -457,9 +723,9 @@
       "9000만원 이상 ~ 9000만원 미만",
       "신경생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067429&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067429&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -471,9 +737,9 @@
       "4500만원 이상 ~ 8500만원 미만",
       "바이오·의료융합 기타/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067418&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067418&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -485,9 +751,9 @@
       "4500만원 이상 ~ 8500만원 미만",
       "바이오·의료융합 기타/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067417&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067417&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -499,9 +765,9 @@
       "3600만원 이상 ~ 7000만원 미만",
       "세포생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067414&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067414&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -513,9 +779,9 @@
       "5000만원 이상 ~ 7000만원 미만",
       "세포생물학/면역학/구조생물 및 생물물리학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067413&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067413&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -527,9 +793,9 @@
       "3000만원 이상 ~ 3600만원 미만",
       "분자세포의학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067407&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067407&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -541,9 +807,9 @@
       "3400만원 이상 ~ 10000만원 미만",
       "분자생물학/기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067402&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067402&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -555,9 +821,9 @@
       "3800만원 이상 ~ 5500만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067396&article.offset=20&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067396&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -571,7 +837,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067395&article.offset=40&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -583,9 +849,9 @@
       "4000만원 이상 ~ 5000만원 미만",
       "미생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067374&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067374&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -597,9 +863,9 @@
       "4500만원 이상 ~ 5400만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067371&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067371&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -611,9 +877,9 @@
       "4200만원 이상 ~ 5400만원 미만",
       "분자생물학/종양의학/다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067350&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067350&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -625,9 +891,9 @@
       "3000만원 이상 ~ 3600만원 미만",
       "분자생물학/종양의학/다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067348&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067348&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -639,9 +905,9 @@
       "6000만원 이상 ~ 7000만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067347&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067347&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -653,9 +919,9 @@
       "3000만원 이상 ~ 4200만원 미만",
       "분자생물학/종양의학/다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067345&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067345&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -667,9 +933,9 @@
       "4200만원 이상 ~ 4200만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067332&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067332&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -681,9 +947,9 @@
       "4000만원 이상 ~ 10000만원 미만",
       "분자생물학/생명과학 기타/생화학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067328&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067328&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -695,9 +961,9 @@
       "4000만원 이상 ~ 10000만원 미만",
       "분자생물학/생명과학 기타/생화학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067327&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067327&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -709,9 +975,9 @@
       "3300만원 이상 ~ 3600만원 미만",
       "생화학/노화/암생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067303&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067303&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -723,9 +989,9 @@
       "4000만원 이상 ~ 10000만원 미만",
       "세포생물학/분자생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067301&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067301&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -737,9 +1003,9 @@
       "4000만원 이상 ~ 5200만원 미만",
       "식품학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067280&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067280&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -751,9 +1017,9 @@
       "4000만원 이상 ~ 8000만원 미만",
       "바이오·의료융합 기타/생물공학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067277&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067277&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -765,9 +1031,9 @@
       "4500만원 이상 ~ 7000만원 미만",
       "인체시스템의학/면역의학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067275&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067275&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -779,9 +1045,9 @@
       "3500만원 이상 ~ 3500만원 미만",
       "세포생물학/바이오소재/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067273&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067273&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -793,9 +1059,9 @@
       "2600만원 이상 ~ 2600만원 미만",
       "식물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067260&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067260&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -807,9 +1073,9 @@
       "3600만원 이상 ~ 4000만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067256&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067256&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -821,9 +1087,9 @@
       "3000만원 이상 ~ 4500만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067246&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067246&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -835,9 +1101,9 @@
       "3400만원 이상 ~ 4000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067245&article.offset=40&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067245&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -851,7 +1117,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067241&article.offset=60&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -863,9 +1129,9 @@
       "5000만원 이상 ~ 6500만원 미만",
       "세포생물학/생화학/노화/암생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067219&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067219&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -877,9 +1143,9 @@
       "4300만원 이상 ~ 8000만원 미만",
       "생물공학/세포생물학/기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067208&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067208&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -891,9 +1157,9 @@
       "3000만원 이상 ~ 4200만원 미만",
       "생리학/기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067205&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067205&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -905,9 +1171,9 @@
       "3000만원 이상 ~ 4000만원 미만",
       "종양의학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067197&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067197&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -919,9 +1185,9 @@
       "3000만원 이상 ~ 5000만원 미만",
       "미생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067179&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067179&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -933,9 +1199,9 @@
       "3500만원 이상 ~ 5000만원 미만",
       "세포생물학/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067168&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067168&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -947,9 +1213,9 @@
       "2700만원 이상 ~ 3200만원 미만",
       "동물자원학/수의학/면역학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067167&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067167&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -961,9 +1227,9 @@
       "3000만원 이상 ~ 5000만원 미만",
       "분자세포의학/종양의학/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067165&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067165&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -975,9 +1241,9 @@
       "4000만원 이상 ~ 5000만원 미만",
       "면역학/면역의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067162&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067162&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -989,9 +1255,9 @@
       "3000만원 이상 ~ 5000만원 미만",
       "인체시스템의학/생화학/바이오센싱 및 나노바이오물질"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067149&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067149&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1003,9 +1269,9 @@
       "3300만원 이상 ~ 6000만원 미만",
       "분자생물학/생화학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067147&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067147&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -1017,9 +1283,9 @@
       "6000만원 이상 ~ 8000만원 미만",
       "구조생물 및 생물물리학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067133&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067133&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1031,9 +1297,9 @@
       "4000만원 이상 ~ 8000만원 미만",
       "신경생물학/분자세포의학/생리학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067129&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067129&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1045,9 +1311,9 @@
       "4000만원 이상 ~ 4500만원 미만",
       "분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067120&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067120&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -1059,9 +1325,9 @@
       "3000만원 이상 ~ 4500만원 미만",
       "의료기기"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067098&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067098&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1073,9 +1339,9 @@
       "3200만원 이상 ~ 4500만원 미만",
       "분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067094&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067094&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1087,9 +1353,9 @@
       "3000만원 이상 ~ 7000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067082&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067082&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1101,9 +1367,9 @@
       "3000만원 이상 ~ 7000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067080&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067080&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1115,9 +1381,9 @@
       "5000만원 이상 ~ 6000만원 미만",
       "세포생물학/생화학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067060&article.offset=60&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067060&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1131,7 +1397,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067059&article.offset=80&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1143,9 +1409,9 @@
       "2700만원 이상 ~ 3900만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067056&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067056&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1157,9 +1423,9 @@
       "3500만원 이상 ~ 3700만원 미만",
       "발생생물학/동물자원학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067045&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067045&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1171,9 +1437,9 @@
       "5500만원 이상 ~ 6000만원 미만",
       "바이오센싱 및 나노바이오물질/바이오소재"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067018&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067018&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1185,9 +1451,9 @@
       "8000만원 이상 ~ 8200만원 미만",
       "세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067009&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067009&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -1199,9 +1465,9 @@
       "3500만원 이상 ~ 9000만원 미만",
       "면역학/면역의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066987&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066987&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1213,9 +1479,9 @@
       "2600만원 이상 ~ 3600만원 미만",
       "노화/암생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066975&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066975&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1227,9 +1493,9 @@
       "3600만원 이상 ~ 4200만원 미만",
       "다학제 융합/복합/유전 및 유전체의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066974&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066974&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1241,9 +1507,9 @@
       "2800만원 이상 ~ 3000만원 미만",
       "세포생물학/노화/암생물학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066962&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066962&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1255,9 +1521,9 @@
       "3000만원 이상 ~ 3600만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066961&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066961&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -1269,9 +1535,9 @@
       "3000만원 이상 ~ 3600만원 미만",
       "동물자원학/신경생물학/의약학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066953&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066953&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1283,9 +1549,9 @@
       "4000만원 이상 ~ 5000만원 미만",
       "면역학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066948&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066948&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1297,9 +1563,9 @@
       "3600만원 이상 ~ 3600만원 미만",
       "약학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066930&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066930&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1311,9 +1577,9 @@
       "3500만원 이상 ~ 4200만원 미만",
       "바이오·의료융합 기타/의료기기/바이오소재"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066928&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066928&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1325,9 +1591,9 @@
       "3600만원 이상 ~ 7000만원 미만",
       "분자생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066918&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066918&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1339,9 +1605,9 @@
       "5000만원 이상 ~ 5800만원 미만",
       "약리의학/생화학/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066872&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066872&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1353,9 +1619,9 @@
       "5000만원 이상 ~ 5500만원 미만",
       "세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066852&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066852&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -1367,9 +1633,9 @@
       "3000만원 이상 ~ 7000만원 미만",
       "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066815&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066815&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1381,9 +1647,9 @@
       "9000만원 이상 ~ 11000만원 미만",
       "면역의학/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066802&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066802&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1395,23 +1661,9 @@
       "4500만원 이상 ~ 5000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066775&article.offset=80&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066775&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "학사",
-    "title": "SNYOU 여성의원 (에스앤유 여성의원 난임 특화병원)",
-    "period": "",
-    "tags": [
-      "정규직",
-      "연구원",
-      "3800만원 이상 ~ 9000만원 미만",
-      "발생생물학/세포생물학/생명과학 기타"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066769&article.offset=100&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1425,7 +1677,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066765&article.offset=100&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1437,9 +1689,9 @@
       "3300만원 이상 ~ 4500만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066759&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066759&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1451,9 +1703,9 @@
       "4000만원 이상 ~ 4100만원 미만",
       "세포생물학/분자생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066753&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066753&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1465,9 +1717,9 @@
       "2600만원 이상 ~ 3000만원 미만",
       "응용생물화학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066729&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066729&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1479,9 +1731,9 @@
       "3000만원 이상 ~ 3600만원 미만",
       "응용생물화학/생물공학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066725&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066725&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1493,9 +1745,9 @@
       "3500만원 이상 ~ 3800만원 미만",
       "발생생물학/동물자원학/생물공학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066705&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066705&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1507,9 +1759,9 @@
       "3000만원 이상 ~ 3500만원 미만",
       "분자생물학/재생의학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066701&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066701&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -1521,9 +1773,9 @@
       "2600만원 이상 ~ 2700만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066670&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066670&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1535,9 +1787,9 @@
       "5000만원 이상 ~ 10000만원 미만",
       "유전학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066642&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066642&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1549,9 +1801,9 @@
       "4400만원 이상 ~ 5000만원 미만",
       "세포생물학/세포생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066610&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066610&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1563,9 +1815,9 @@
       "3200만원 이상 ~ 3600만원 미만",
       "분자생물학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066599&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066599&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1577,9 +1829,9 @@
       "9000만원 이상 ~ 10900만원 미만",
       "신경생물학/생화학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066588&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066588&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1591,9 +1843,9 @@
       "8700만원 이상 ~ 9700만원 미만",
       "다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066573&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066573&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1605,9 +1857,9 @@
       "5000만원 이상 ~ 7000만원 미만",
       "바이오소재"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066564&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066564&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -1619,9 +1871,9 @@
       "4000만원 이상 ~ 6000만원 미만",
       "분자생물학/유전학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066542&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066542&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1633,9 +1885,9 @@
       "4500만원 이상 ~ 7000만원 미만",
       "면역학/바이오소재/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066540&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066540&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1647,9 +1899,9 @@
       "4800만원 이상 ~ 6000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066526&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066526&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1661,9 +1913,9 @@
       "3700만원 이상 ~ 8000만원 미만",
       "발생생물학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066525&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066525&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1675,9 +1927,9 @@
       "3000만원 이상 ~ 3600만원 미만",
       "유전자발현/분자생물학/생리학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066516&article.offset=100&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066516&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1691,7 +1943,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066513&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1705,7 +1957,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066488&article.offset=120&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1717,9 +1969,9 @@
       "3400만원 이상 ~ 4000만원 미만",
       "면역의학/면역학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066487&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066487&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1731,9 +1983,9 @@
       "2700만원 이상 ~ 3000만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066469&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066469&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1745,9 +1997,9 @@
       "3100만원 이상 ~ 3500만원 미만",
       "면역학/노화/암생물학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066456&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066456&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사수료",
@@ -1759,9 +2011,9 @@
       "9600만원 이상 ~ 10900만원 미만",
       "생리학/분자생물학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066453&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066453&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1773,9 +2025,9 @@
       "6500만원 이상 ~ 7800만원 미만",
       "면역의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066387&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066387&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사수료",
@@ -1787,9 +2039,9 @@
       "4000만원 이상 ~ 6000만원 미만",
       "분자생물학/면역학/미생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066376&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066376&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1801,9 +2053,9 @@
       "5000만원 이상 ~ 6000만원 미만",
       "세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066343&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066343&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -1815,9 +2067,9 @@
       "4500만원 이상 ~ 6000만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066337&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066337&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1829,9 +2081,9 @@
       "5300만원 이상 ~ 10000만원 미만",
       "유전학/생명과학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066297&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066297&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1843,9 +2095,9 @@
       "9000만원 이상 ~ 9000만원 미만",
       "바이오소재/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066285&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066285&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1857,9 +2109,9 @@
       "4500만원 이상 ~ 6500만원 미만",
       "생화학/생물공학/약학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066272&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066272&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1871,9 +2123,9 @@
       "6000만원 이상 ~ 12000만원 미만",
       "약학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066270&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066270&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -1885,9 +2137,9 @@
       "4000만원 이상 ~ 7000만원 미만",
       "약학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066267&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066267&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1899,9 +2151,9 @@
       "3500만원 이상 ~ 4500만원 미만",
       "분자생물학/의약학 기타/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066178&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066178&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -1913,9 +2165,9 @@
       "3200만원 이상 ~ 7000만원 미만",
       "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066174&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066174&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1927,9 +2179,9 @@
       "7800만원 이상 ~ 9100만원 미만",
       "세포생물학/종양의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066173&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066173&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -1941,9 +2193,9 @@
       "8600만원 이상 ~ 9000만원 미만",
       "신경생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066161&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066161&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -1955,9 +2207,9 @@
       "2600만원 이상 ~ 2600만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066157&article.offset=120&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066157&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -1971,35 +2223,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066125&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "학사",
-    "title": "(주)인트론바이오 R&BD 및 영업 부문",
-    "period": "",
-    "tags": [
-      "정규직",
-      "신입사원",
-      "4500만원 이상 ~ 9000만원 미만",
-      "바이오·의료융합 기타"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066117&article.offset=140&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "(주)인트론바이오 R&BD 부문 (인트론 R&BD 연구소)",
-    "period": "",
-    "tags": [
-      "정규직",
-      "신입사원",
-      "4500만원 이상 ~ 9000만원 미만",
-      "바이오·의료융합 기타"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066116&article.offset=140&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2013,7 +2237,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066110&article.offset=140&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2025,9 +2249,9 @@
       "4000만원 이상 ~ 5100만원 미만",
       "세포생물학/분자생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066096&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066096&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2039,9 +2263,9 @@
       "3500만원 이상 ~ 4000만원 미만",
       "세포생물학/영양학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066038&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066038&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2053,9 +2277,9 @@
       "3600만원 이상 ~ 4800만원 미만",
       "간호학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066031&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066031&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2067,9 +2291,9 @@
       "5000만원 이상 ~ 6500만원 미만",
       "의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066026&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066026&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -2081,23 +2305,9 @@
       "4000만원 이상 ~ 7000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065993&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065993&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "박사",
-    "title": "동남권원자력의학원",
-    "period": "",
-    "tags": [
-      "계약직",
-      "연구원",
-      "4100만원 이상 ~ 4400만원 미만",
-      "분자생물학/유전학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065984&article.offset=140&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2109,9 +2319,9 @@
       "3700만원 이상 ~ 4200만원 미만",
       "수의학/세포생물학/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065981&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065981&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2123,9 +2333,9 @@
       "4100만원 이상 ~ 5000만원 미만",
       "세포생물학/생물공학/유전학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065980&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065980&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2137,9 +2347,9 @@
       "4100만원 이상 ~ 8000만원 미만",
       "유전학/분자생물학/발생생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065979&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065979&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2151,9 +2361,9 @@
       "6700만원 이상 ~ 8700만원 미만",
       "다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065936&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065936&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2165,9 +2375,9 @@
       "5000만원 이상 ~ 7200만원 미만",
       "응용의학/분자생물학/의약학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065923&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065923&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2179,9 +2389,9 @@
       "7000만원 이상 ~ 9000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065912&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065912&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2193,9 +2403,9 @@
       "8700만원 이상 ~ 10000만원 미만",
       "생리학/분자생물학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065905&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065905&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2207,9 +2417,9 @@
       "4200만원 이상 ~ 5200만원 미만",
       "종양의학/면역의학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065898&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065898&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2221,9 +2431,9 @@
       "5000만원 이상 ~ 6000만원 미만",
       "약리의학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065891&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065891&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2235,9 +2445,9 @@
       "9000만원 이상 ~ 12000만원 미만",
       "노화/암생물학/종양의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065878&article.offset=140&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065878&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2251,7 +2461,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065812&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2265,7 +2475,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065811&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2279,7 +2489,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065810&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2293,7 +2503,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065784&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2307,7 +2517,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065766&article.offset=160&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -2319,9 +2529,9 @@
       "3200만원 이상 ~ 7000만원 미만",
       "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065714&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065714&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2333,9 +2543,9 @@
       "8500만원 이상 ~ 9000만원 미만",
       "세포생물학/노화/암생물학/구조생물 및 생물물리학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065688&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065688&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2347,9 +2557,9 @@
       "4000만원 이상 ~ 4100만원 미만",
       "생물공학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065686&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065686&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2361,9 +2571,9 @@
       "5000만원 이상 ~ 6500만원 미만",
       "분자생물학/신경생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065665&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065665&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2375,9 +2585,9 @@
       "3600만원 이상 ~ 4800만원 미만",
       "간호학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065555&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065555&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2389,9 +2599,9 @@
       "5000만원 이상 ~ 6500만원 미만",
       "뇌인지과학/의료기기/다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065516&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065516&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2403,9 +2613,9 @@
       "4000만원 이상 ~ 5600만원 미만",
       "바이오·의료융합 기타/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065467&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065467&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2417,9 +2627,9 @@
       "3600만원 이상 ~ 5000만원 미만",
       "다학제 융합/복합/생화학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065466&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065466&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2431,9 +2641,9 @@
       "3500만원 이상 ~ 4000만원 미만",
       "생화학/인체시스템의학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065441&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065441&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -2445,9 +2655,9 @@
       "3400만원 이상 ~ 5000만원 미만",
       "세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065434&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065434&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -2459,9 +2669,9 @@
       "2600만원 이상 ~ 2600만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065432&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065432&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2473,9 +2683,9 @@
       "3000만원 이상 ~ 7000만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065403&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065403&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2487,9 +2697,9 @@
       "5000만원 이상 ~ 6000만원 미만",
       "생화학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065394&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065394&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2501,9 +2711,9 @@
       "3000만원 이상 ~ 6500만원 미만",
       "세포생물학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065392&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065392&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2515,9 +2725,9 @@
       "4000만원 이상 ~ 5000만원 미만",
       "세포생물학/분자생물학/종양의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065379&article.offset=160&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065379&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2531,7 +2741,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065358&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2545,7 +2755,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065347&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2559,7 +2769,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065258&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2573,7 +2783,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065225&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2587,7 +2797,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065198&article.offset=180&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2599,9 +2809,9 @@
       "5000만원 이상 ~ 6000만원 미만",
       "수의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065174&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065174&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2613,9 +2823,9 @@
       "3000만원 이상 ~ 3300만원 미만",
       "종양의학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065149&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065149&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -2627,9 +2837,9 @@
       "7000만원 이상 ~ 8000만원 미만",
       "약학/약리의학/응용의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065016&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065016&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2641,9 +2851,9 @@
       "3800만원 이상 ~ 4500만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065002&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065002&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2655,9 +2865,9 @@
       "4000만원 이상 ~ 5000만원 미만",
       "세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064946&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064946&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2669,9 +2879,9 @@
       "2600만원 이상 ~ 2600만원 미만",
       "미생물학/분자생물학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064874&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064874&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2683,9 +2893,9 @@
       "4300만원 이상 ~ 8000만원 미만",
       "분자생물학/미생물학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064862&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064862&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -2697,9 +2907,9 @@
       "3200만원 이상 ~ 7000만원 미만",
       "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064830&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064830&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -2711,9 +2921,9 @@
       "3400만원 이상 ~ 7000만원 미만",
       "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064829&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064829&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2725,9 +2935,9 @@
       "7000만원 이상 ~ 9000만원 미만",
       "다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064765&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064765&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2739,9 +2949,9 @@
       "2800만원 이상 ~ 2800만원 미만",
       "식품학/분자생물학/기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064744&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064744&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -2753,9 +2963,9 @@
       "2600만원 이상 ~ 2600만원 미만",
       "약학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064726&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064726&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -2767,9 +2977,9 @@
       "3000만원 이상 ~ 9000만원 미만",
       "재생의학/의료기기/바이오소재"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064675&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064675&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2781,9 +2991,9 @@
       "5000만원 이상 ~ 7000만원 미만",
       "분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064672&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064672&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -2795,9 +3005,9 @@
       "3200만원 이상 ~ 7000만원 미만",
       "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064619&article.offset=180&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064619&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -2811,7 +3021,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064618&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2825,21 +3035,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064615&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "ABCbiotech㈜ 제약·바이오 사업개발 및 프로젝트관리 팀장 채용",
-    "period": "",
-    "tags": [
-      "정규직",
-      "경력사원",
-      "6000만원 이상 ~ 10000만원 미만",
-      "약학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064589&article.offset=200&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2853,7 +3049,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064586&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2867,7 +3063,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064556&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2881,7 +3077,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064555&article.offset=200&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2893,9 +3089,9 @@
       "3600만원 이상 ~ 5000만원 미만",
       "바이오소재"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064509&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064509&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2907,9 +3103,9 @@
       "2800만원 이상 ~ 3000만원 미만",
       "세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064480&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064480&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -2921,9 +3117,9 @@
       "3000만원 이상 ~ 3400만원 미만",
       "약학/발생생물학/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064467&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064467&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2935,9 +3131,9 @@
       "5000만원 이상 ~ 7000만원 미만",
       "분자생물학/신경의학/바이오소재"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064431&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064431&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2949,9 +3145,9 @@
       "4000만원 이상 ~ 6000만원 미만",
       "분자세포의학/종양의학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064316&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064316&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -2963,9 +3159,9 @@
       "4800만원 이상 ~ 9600만원 미만",
       "면역의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064087&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064087&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2977,9 +3173,9 @@
       "3700만원 이상 ~ 3900만원 미만",
       "발생생물학/생명과학 기타/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064046&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10064046&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -2991,9 +3187,9 @@
       "5000만원 이상 ~ 8000만원 미만",
       "발생생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063909&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063909&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -3005,9 +3201,9 @@
       "3000만원 이상 ~ 3200만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063849&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063849&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3019,9 +3215,9 @@
       "3000만원 이상 ~ 5000만원 미만",
       "세포생물학/미생물학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063842&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063842&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3033,9 +3229,9 @@
       "5500만원 이상 ~ 7000만원 미만",
       "바이오·의료융합 기타/분자생물학/생물공학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063830&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063830&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3047,9 +3243,9 @@
       "4000만원 이상 ~ 6100만원 미만",
       "신경생물학/기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063823&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063823&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3061,9 +3257,9 @@
       "2600만원 이상 ~ 2600만원 미만",
       "생화학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063805&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063805&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3075,9 +3271,9 @@
       "3000만원 이상 ~ 5000만원 미만",
       "세포생물학/미생물학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063790&article.offset=200&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063790&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3091,7 +3287,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063786&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3105,7 +3301,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063645&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3119,7 +3315,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063644&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3133,21 +3329,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063636&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "학사",
-    "title": "순천향대학교 부천병원 안과",
-    "period": "",
-    "tags": [
-      "계약직",
-      "연구원",
-      "3600만원 이상 ~ 4300만원 미만",
-      "분자세포의학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063580&article.offset=220&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3161,7 +3343,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063342&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3175,7 +3357,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063316&article.offset=220&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3187,9 +3369,9 @@
       "3600만원 이상 ~ 4800만원 미만",
       "세포생물학/바이오소재/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063291&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063291&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3201,9 +3383,9 @@
       "3500만원 이상 ~ 4000만원 미만",
       "신경생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063256&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063256&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3215,9 +3397,9 @@
       "4500만원 이상 ~ 6000만원 미만",
       "생화학/종양의학/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063181&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063181&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3229,9 +3411,9 @@
       "9300만원 이상 ~ 12400만원 미만",
       "노화/암생물학/감염생물학/세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063153&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063153&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3243,9 +3425,9 @@
       "3000만원 이상 ~ 7000만원 미만",
       "뇌인지과학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063130&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063130&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3257,9 +3439,9 @@
       "3000만원 이상 ~ 4500만원 미만",
       "분자생물학/노화/암생물학/면역학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063120&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063120&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3271,9 +3453,9 @@
       "6000만원 이상 ~ 8000만원 미만",
       "면역의학/면역학/다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063092&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10063092&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "전문대졸",
@@ -3285,9 +3467,9 @@
       "4000만원 이상 ~ 10000만원 미만",
       "인체시스템의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062929&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062929&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3299,9 +3481,9 @@
       "2600만원 이상 ~ 4000만원 미만",
       "바이오소재/재생의학/신경의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062927&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062927&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3313,9 +3495,9 @@
       "4000만원 이상 ~ 6000만원 미만",
       "미생물학/분류/생태/환경생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062922&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062922&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3327,9 +3509,9 @@
       "5000만원 이상 ~ 5000만원 미만",
       "식물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062905&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062905&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3341,9 +3523,9 @@
       "3600만원 이상 ~ 4000만원 미만",
       "생화학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062835&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062835&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3355,9 +3537,9 @@
       "3600만원 이상 ~ 4000만원 미만",
       "면역학/종양의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062834&article.offset=220&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062834&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3371,7 +3553,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062715&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3385,7 +3567,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062665&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3399,7 +3581,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062663&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3413,7 +3595,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062637&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3427,21 +3609,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062635&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "학사",
-    "title": "에이비씨바이오텍 연구·사업개발 업무지원 및 서무 채용",
-    "period": "",
-    "tags": [
-      "정규직",
-      "경력사원",
-      "3000만원 이상 ~ 4500만원 미만",
-      "기타"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062575&article.offset=240&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3455,21 +3623,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062568&article.offset=240&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "ABCbiotech㈜ 제약·바이오 사업개발 및 프로젝트관리 팀장 채용",
-    "period": "",
-    "tags": [
-      "정규직",
-      "경력사원",
-      "6000만원 이상 ~ 10000만원 미만",
-      "약학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062518&article.offset=240&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3483,7 +3637,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062446&article.offset=240&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3495,9 +3649,9 @@
       "3000만원 이상 ~ 4000만원 미만",
       "바이오센싱 및 나노바이오물질/바이오소재"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062398&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062398&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3509,9 +3663,9 @@
       "3000만원 이상 ~ 6000만원 미만",
       "의료기기"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062289&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062289&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3523,9 +3677,9 @@
       "7000만원 이상 ~ 12000만원 미만",
       "신경생물학/발생생물학/유전 및 유전체의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062200&article.offset=240&articleLimit=20&type=premium",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062200&article.offset=260&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3537,9 +3691,9 @@
       "5000만원 이상 ~ 5400만원 미만",
       "종양의학/재생의학/면역의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062196&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062196&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -3551,9 +3705,9 @@
       "3000만원 이상 ~ 3500만원 미만",
       "분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062180&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062180&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3565,9 +3719,9 @@
       "4000만원 이상 ~ 8000만원 미만",
       "분자생물학/생화학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062158&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062158&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3579,9 +3733,9 @@
       "4900만원 이상 ~ 15000만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062102&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062102&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3593,9 +3747,9 @@
       "4900만원 이상 ~ 15000만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062100&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062100&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3607,9 +3761,9 @@
       "8000만원 이상 ~ 9000만원 미만",
       "생물공학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062088&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10062088&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3621,9 +3775,9 @@
       "3500만원 이상 ~ 4300만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061984&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061984&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3635,9 +3789,9 @@
       "4000만원 이상 ~ 5000만원 미만",
       "수의학/미생물학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061948&article.offset=240&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061948&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3651,7 +3805,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061946&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3665,7 +3819,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061891&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3679,7 +3833,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061857&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3693,7 +3847,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061843&article.offset=260&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3707,7 +3861,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061813&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3721,7 +3875,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061807&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3735,7 +3889,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061776&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3749,7 +3903,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061740&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3763,7 +3917,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061737&article.offset=260&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3775,9 +3929,9 @@
       "4500만원 이상 ~ 6000만원 미만",
       "세포생물학/재생의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061726&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061726&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3789,9 +3943,9 @@
       "3600만원 이상 ~ 5000만원 미만",
       "다학제 융합/복합"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061690&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061690&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3803,9 +3957,9 @@
       "3000만원 이상 ~ 3800만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061499&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061499&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3817,23 +3971,9 @@
       "2800만원 이상 ~ 4000만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061450&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061450&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "석사",
-    "title": "ABCbiotech㈜ 제약·바이오 사업개발 및 프로젝트관리 팀장 채용",
-    "period": "",
-    "tags": [
-      "정규직",
-      "경력사원",
-      "6000만원 이상 ~ 10000만원 미만",
-      "약학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061328&article.offset=260&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -3845,9 +3985,9 @@
       "3000만원 이상 ~ 3600만원 미만",
       "세포생물학/유전자발현/분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061138&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10061138&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3859,9 +3999,9 @@
       "2700만원 이상 ~ 3300만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060994&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060994&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3873,9 +4013,9 @@
       "3600만원 이상 ~ 4500만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060979&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060979&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -3887,9 +4027,9 @@
       "3300만원 이상 ~ 8000만원 미만",
       "세포생물학/재생의학/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060953&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060953&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -3901,9 +4041,9 @@
       "2600만원 이상 ~ 3000만원 미만",
       "의약학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060951&article.offset=260&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060951&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3915,9 +4055,9 @@
       "7000만원 이상 ~ 10000만원 미만",
       "의약학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060800&article.offset=260&articleLimit=20&type=premium",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060800&article.offset=280&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3931,7 +4071,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060672&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사수료",
@@ -3945,7 +4085,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060660&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -3959,7 +4099,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060644&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3973,7 +4113,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060635&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -3987,7 +4127,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060354&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4001,7 +4141,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060353&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4015,7 +4155,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060352&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4029,7 +4169,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060331&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4043,7 +4183,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10060287&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4057,7 +4197,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059891&article.offset=280&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4069,9 +4209,9 @@
       "6800만원 이상 ~ 8000만원 미만",
       "신경생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059721&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059721&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4083,9 +4223,9 @@
       "3000만원 이상 ~ 3800만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059682&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059682&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4097,9 +4237,9 @@
       "4000만원 이상 ~ 10000만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059654&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059654&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4111,9 +4251,9 @@
       "4000만원 이상 ~ 10000만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059653&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059653&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4125,9 +4265,9 @@
       "4000만원 이상 ~ 10000만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059650&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059650&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -4139,9 +4279,9 @@
       "4900만원 이상 ~ 15000만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059560&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059560&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4153,9 +4293,9 @@
       "4900만원 이상 ~ 15000만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059556&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059556&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4167,9 +4307,9 @@
       "3000만원 이상 ~ 3500만원 미만",
       "분자생물학/바이오소재"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059221&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059221&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4181,9 +4321,9 @@
       "4000만원 이상 ~ 8000만원 미만",
       "미생물학/분자생물학/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059068&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059068&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -4195,9 +4335,9 @@
       "5000만원 이상 ~ 6000만원 미만",
       "구조생물 및 생물물리학/바이오소재/기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059040&article.offset=280&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10059040&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4211,7 +4351,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058999&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4225,7 +4365,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058709&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4239,7 +4379,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058692&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4253,7 +4393,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058691&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4267,7 +4407,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058666&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4281,7 +4421,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058639&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4295,7 +4435,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058566&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4309,7 +4449,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058565&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4323,7 +4463,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058505&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -4337,7 +4477,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058436&article.offset=300&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4349,9 +4489,9 @@
       "3000만원 이상 ~ 3400만원 미만",
       "분자세포의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058342&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058342&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -4363,9 +4503,9 @@
       "5000만원 이상 ~ 10000만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058291&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058291&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4377,9 +4517,9 @@
       "4500만원 이상 ~ 6000만원 미만",
       "바이오·의료융합 기타/신경생물학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058210&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058210&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4391,9 +4531,9 @@
       "6000만원 이상 ~ 7000만원 미만",
       "종양의학/면역의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058077&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058077&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4405,9 +4545,9 @@
       "6000만원 이상 ~ 7000만원 미만",
       "세포생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058051&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058051&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -4419,9 +4559,9 @@
       "2600만원 이상 ~ 2600만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058029&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10058029&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4433,9 +4573,9 @@
       "5000만원 이상 ~ 5000만원 미만",
       "구조생물 및 생물물리학/유전자발현/식물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057872&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057872&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4447,9 +4587,9 @@
       "12000만원 이상 ~ 13000만원 미만",
       "세포생물학/분자생물학/종양의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057830&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057830&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4461,9 +4601,9 @@
       "10000만원 이상 ~ 11700만원 미만",
       "세포생물학/유전학/분자생물학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057806&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057806&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -4475,9 +4615,9 @@
       "3400만원 이상 ~ 4000만원 미만",
       "바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057744&article.offset=300&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057744&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사수료",
@@ -4491,7 +4631,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057743&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4505,7 +4645,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057729&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -4519,7 +4659,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057560&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4533,7 +4673,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057550&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4547,7 +4687,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057543&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4561,7 +4701,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057537&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4575,7 +4715,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057494&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4589,7 +4729,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057436&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4603,7 +4743,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057342&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -4617,7 +4757,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057229&article.offset=320&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4629,9 +4769,9 @@
       "3600만원 이상 ~ 7000만원 미만",
       "세포생물학/생화학/면역학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057226&article.offset=320&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057226&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4643,9 +4783,9 @@
       "3400만원 이상 ~ 4200만원 미만",
       "감염생물학/미생물학/수의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057205&article.offset=320&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057205&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -4657,9 +4797,9 @@
       "4000만원 이상 ~ 12000만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057173&article.offset=320&articleLimit=20&type=premium",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057173&article.offset=340&articleLimit=20&type=premium",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학력무관",
@@ -4671,9 +4811,9 @@
       "4000만원 이상 ~ 4700만원 미만",
       "기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057172&article.offset=320&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10057172&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4685,9 +4825,9 @@
       "4300만원 이상 ~ 4600만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10056985&article.offset=320&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10056985&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4699,9 +4839,9 @@
       "3900만원 이상 ~ 4200만원 미만",
       "생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10056980&article.offset=320&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10056980&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사수료",
@@ -4713,23 +4853,9 @@
       "9400만원 이상 ~ 13000만원 미만",
       "분자생물학/유전학/유전 및 유전체의학"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10056470&article.offset=320&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10056470&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
-  },
-  {
-    "company": "박사",
-    "title": "University of Texas Health Science Center at Houston",
-    "period": "",
-    "tags": [
-      "계약직",
-      "PostDoc",
-      "8600만원 이상 ~ 10500만원 미만",
-      "약학/생물공학"
-    ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10056417&article.offset=320&articleLimit=20",
-    "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -4741,9 +4867,9 @@
       "3000만원 이상 ~ 3600만원 미만",
       "분자생물학/유전학/생명과학 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10055866&article.offset=320&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10055866&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4755,9 +4881,9 @@
       "3600만원 이상 ~ 5500만원 미만",
       "생명과학 기타/의약학 기타/바이오·의료융합 기타"
     ],
-    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10055220&article.offset=320&articleLimit=20",
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10055220&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "석사",
@@ -4771,7 +4897,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10052613&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4785,7 +4911,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10050363&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4799,7 +4925,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10048313&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4813,7 +4939,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10042975&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4827,7 +4953,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10039654&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "학사",
@@ -4841,7 +4967,7 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10028646&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   },
   {
     "company": "박사",
@@ -4855,6 +4981,6 @@
     ],
     "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10014783&article.offset=340&articleLimit=20",
     "source": "BRIC",
-    "crawled_at": "2026-12-02"
+    "crawled_at": "2026-12-04"
   }
 ]
