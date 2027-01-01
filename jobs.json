@@ -1,1 +1,562 @@
-[]
+[
+  {
+    "company": "학력무관",
+    "title": "한국생명공학연구원 2026-8차 계약직(연구원/기술원/행정원) 채용 공고",
+    "period": "",
+    "tags": [
+      "계약직",
+      "기타",
+      "3000만원 이상 ~ 7300만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10071375&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "학사",
+    "title": "(주)애드바이오메디텍 연구개발 관련 연구원 (학사 이상, 신입/경력) 모집",
+    "period": "",
+    "tags": [
+      "정규직",
+      "연구원",
+      "3200만원 이상 ~ 5000만원 미만",
+      "분자생물학/바이오·의료융합 기타/기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10070822&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "주식회사 다안바이오테라퓨틱스 연구QA 및 약리/약효 연구원 채용",
+    "period": "",
+    "tags": [
+      "정규직",
+      "연구원",
+      "7000만원 이상 ~ 10000만원 미만",
+      "의약학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10071931&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "연세대학교의과대학 다안 암 연구실(폐암 신약개발) 박사(팀장급) 연구원 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "8000만원 이상 ~ 10000만원 미만",
+      "노화/암생물학/종양의학/바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10071461&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "학사",
+    "title": "비엔뷔바이오랩 세포배양 관련 연구원(학사) 모집",
+    "period": "",
+    "tags": [
+      "정규직",
+      "연구원",
+      "3000만원 이상 ~ 4500만원 미만",
+      "바이오소재/세포생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10069810&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "강원대학교 G-LAMP사업단 박사후연구원 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "5500만원 이상 ~ 8000만원 미만",
+      "생리학/미생물학/기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10068683&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "서울대학교병원 (서울대학교 의과대학) 비뇨의학과 박사후연구원 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4200만원 이상 ~ 5500만원 미만",
+      "종양의학/면역의학/분자세포의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10067895&article.offset=0&articleLimit=20&type=premium",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "충남대학교 의과대학 단백질대사 신호전달 네트워크 연구실 석사후연구원 모집",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3300만원 이상 ~ 4000만원 미만",
+      "생화학/노화/암생물학/분자세포의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072367&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "충남대학교 의과대학 단백질대사 신호전달 네트워크 연구실 박사후연구원 및 연구교수 모집",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "5000만원 이상 ~ 6000만원 미만",
+      "생화학/노화/암생물학/분자세포의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072366&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "마마파파&베이비 산부인과 의원(난임전문병원)",
+    "period": "",
+    "tags": [
+      "정규직",
+      "연구원",
+      "3500만원 이상 ~ 3700만원 미만",
+      "발생생물학/동물자원학/생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072354&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "[서울대학교 LAMP 포스닥] 시스템화학단백체학 연구실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "5500만원 이상 ~ 5500만원 미만",
+      "생화학/세포생물학/분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072351&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "건국대학교 수의학과 박혜진 교수 창업기업 주식회사 네오카리(NeoCari) 직원 채용 공고",
+    "period": "",
+    "tags": [
+      "정규직",
+      "경력사원",
+      "2700만원 이상 ~ 5000만원 미만",
+      "약리의학/분자세포의학/면역의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072322&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "UNIST 이노코어 InnoCORE 박사후 연구원 모집",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "9000만원 이상 ~ 9000만원 미만",
+      "면역학/분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072317&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "대구가톨릭대학교 의과대학 면역학교실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4000만원 이상 ~ 6000만원 미만",
+      "면역학/세포생물학/분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072316&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "바이오스펙테이터 | 신약개발관련 바이오 전문 | 연구원",
+    "period": "",
+    "tags": [
+      "정규직",
+      "연구원",
+      "4300만원 이상 ~ 4500만원 미만",
+      "세포생물학/분자생물학/생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072315&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "연세대학교 의과대학 생리학교실 박찬욱 교수 연구실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "6000만원 이상 ~ 9000만원 미만",
+      "세포생물학/신경생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072296&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "아주대학교 의과대학 약리학교실_줄기세포 및 오가노이드 질병모델 연구실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3500만원 이상 ~ 6000만원 미만",
+      "신경생물학/발생생물학/바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072264&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "아주대학교 의과대학 약리학교실_줄기세포 및 오가노이드 질병모델 연구실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4500만원 이상 ~ 7000만원 미만",
+      "신경생물학/발생생물학/바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072262&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "삼성서울병원 혈액종양내과 유방암팀 박사후연구원 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4000만원 이상 ~ 7200만원 미만",
+      "종양의학/유전 및 유전체의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072258&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "[한국과학기술연구원(KIST, 서울본원) 뇌과학연구소] 신경회로 및 신경면역학 분야 박사후연구원/석사후연구원/연구인턴 모집",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4500만원 이상 ~ 5000만원 미만",
+      "신경생물학/면역학/뇌인지과학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072214&article.offset=0&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "강원대학교 의과대학 병리학교실 (비교종양학실험실) 연구원 채용 공고",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "5000만원 이상 ~ 5500만원 미만",
+      "종양의학/수의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072201&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "Mayo Clinic",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "8500만원 이상 ~ 9500만원 미만",
+      "신경생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072200&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "국립암센터 AI 생물정보학(Bioinformatics) 연구실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4800만원 이상 ~ 6000만원 미만",
+      "노화/암생물학/유전 및 유전체의학/바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072198&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "국립암센터 AI 생물정보학(Bioinformatics) 연구실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3500만원 이상 ~ 4500만원 미만",
+      "노화/암생물학/유전 및 유전체의학/바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072197&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "한국파스퇴르연구소 감염병 연구 전문인력 양성과정 인턴 모집",
+    "period": "",
+    "tags": [
+      "계약직",
+      "인턴사원",
+      "2700만원 이상 ~ 2700만원 미만",
+      "바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072196&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "KIST 의약소재연구센터 Post-Doc 모집",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4700만원 이상 ~ 5500만원 미만",
+      "바이오소재/바이오·의료융합 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072166&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "학사",
+    "title": "한국과학기술연구원(KIST) 연구원 채용 공고",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3000만원 이상 ~ 4000만원 미만",
+      "신경생물학/신경의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072164&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "2027년 해양경찰연구센터 기간제근로자(연구원) 채용 공고",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3600만원 이상 ~ 4000만원 미만",
+      "유전학/분자생물학/생물공학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072145&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "건양대학교 명곡안연구소",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3400만원 이상 ~ 4400만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072143&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "전북대학교 생명과학과 조교 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "조교",
+      "2700만원 이상 ~ 3500만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072053&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "학력무관",
+    "title": "루트로닉 병리연구팀(조직실험실)",
+    "period": "",
+    "tags": [
+      "계약직",
+      "기타",
+      "3000만원 이상 ~ 3200만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072048&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "[서울송도병원 면역세포연구소] 연구개발팀(R&D) 연구원(석사/박사급) 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3600만원 이상 ~ 7000만원 미만",
+      "세포생물학/생화학/면역학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072045&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "제주대학교 줄기세포연구센터 박사 후 연구원 채용 공고",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "4500만원 이상 ~ 5000만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072032&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "제주대학교 줄기세포연구센터 석사 후 연구원 채용 공고",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "4000만원 이상 ~ 4500만원 미만",
+      "생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072031&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "학사",
+    "title": "[서울송도병원 면역세포연구소] GMP 세포치료제 제조생산팀 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3000만원 이상 ~ 5000만원 미만",
+      "미생물학/면역학/생물공학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072014&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "학사",
+    "title": "[서울송도병원 면역세포연구소] 품질관리팀(QC) 연구원 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3000만원 이상 ~ 5000만원 미만",
+      "세포생물학/미생물학/생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072012&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "학사",
+    "title": "[서울송도병원 면역세포연구소] 품질보증팀(QA) 연구원 채용",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3000만원 이상 ~ 5000만원 미만",
+      "세포생물학/미생물학/생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10072011&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "석사",
+    "title": "삼성서울병원 이비인후과학 교실",
+    "period": "",
+    "tags": [
+      "계약직",
+      "연구원",
+      "3600만원 이상 ~ 4200만원 미만",
+      "뇌인지과학/생리학/종양의학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10071994&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "학력무관",
+    "title": "연세대학교 의대 연구실 연구행정 사무직 채용 (근무시간 협의)",
+    "period": "",
+    "tags": [
+      "계약직",
+      "기타",
+      "2700만원 이상 ~ 2700만원 미만",
+      "세포생물학/분자생물학"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10071952&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  },
+  {
+    "company": "박사",
+    "title": "우석대학교 한의과대학 본초학교실(전주)",
+    "period": "",
+    "tags": [
+      "계약직",
+      "PostDoc",
+      "3500만원 이상 ~ 4500만원 미만",
+      "분자생물학/의약학 기타/생명과학 기타"
+    ],
+    "link": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10071946&article.offset=20&articleLimit=20",
+    "source": "BRIC",
+    "crawled_at": "2027-01-01"
+  }
+]
